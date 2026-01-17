@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="htask1/htask1.csproj" />
+  <Project Path="htask2/htask2.csproj" />
+  <Project Path="htask3/htask3.csproj" />
+  <Project Path="htask4/htask4.csproj" />
+  <Project Path="task1/task1.csproj" />
+  <Project Path="task2/task2.csproj" />
+  <Project Path="task3/task3.csproj" />
+  <Project Path="task4/task4.csproj" />
+</Solution>

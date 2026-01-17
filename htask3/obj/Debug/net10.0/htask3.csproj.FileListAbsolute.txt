@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\С#-26.01.12\htask3\bin\Debug\net10.0\htask3.exe
+C:\Users\User\Desktop\С#-26.01.12\htask3\bin\Debug\net10.0\htask3.deps.json
+C:\Users\User\Desktop\С#-26.01.12\htask3\bin\Debug\net10.0\htask3.runtimeconfig.json
+C:\Users\User\Desktop\С#-26.01.12\htask3\bin\Debug\net10.0\htask3.dll
+C:\Users\User\Desktop\С#-26.01.12\htask3\bin\Debug\net10.0\htask3.pdb
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\htask3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\htask3.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\htask3.AssemblyInfo.cs
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\htask3.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\htask3.dll
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\refint\htask3.dll
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\htask3.pdb
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\htask3.genruntimeconfig.cache
+C:\Users\User\Desktop\С#-26.01.12\htask3\obj\Debug\net10.0\ref\htask3.dll
